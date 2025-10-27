@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there 👋 I'm Sanaz  
 
-<!--
-**sanazbesh/sanazbesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I recently completed my **MEng in Mechanical & Industrial Engineering** at the **University of Toronto**, where I specialized in **Data Analytics and Machine Learning**.  
 
-Here are some ideas to get you started:
+My background is in **industrial engineering**, but my work now focuses on **applied AI** — building practical systems that connect data, optimization, and machine learning. I enjoy projects that bring real structure and efficiency to how people use intelligent tools.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 Current Work  
+- Developing a **Retrieval-Augmented Generation (RAG)** pipeline for an AI-based **client management app for lawyers**  
+- Working with **prompt refinement**, **vector databases**, and **document retrieval** to improve the relevance of LLM responses  
+- Continuing independent projects in **forecasting**, **optimization**, and **data-driven decision support**
+
+---
+
+### ⚙️ Tools and Technologies  
+Python · SQL · scikit-learn · PyTorch · TensorFlow · Hugging Face · Power BI · Pandas · NumPy · Gurobi · Azure  
+
+---
+
+### 📂 A Few of My Projects  
+- [**AI-LawFirm**](https://github.com/sanazbesh/AI-LawFirm) — RAG-based legal assistant that retrieves and summarizes client information using LLMs  
+- [**Demand Forecasting (LSTM)**](#) — Predicting monthly sales using deep learning and comparing results with ARIMA  
+- [**Supply Chain Optimization**](#) — Mixed-integer optimization model in Gurobi to minimize logistics costs  
+
+---
+
+### 🌱 A Bit More About Me  
+I like designing systems that turn data and algorithms into useful, reliable decisions.  
+Right now, I’m focused on exploring how **LLMs and RAG** can be applied responsibly in real-world domains like law and business operations.  
+
+If you’re working on something similar or want to connect, feel free to reach out.  
+
+📫 **besharatisanaz48@gmail.com**  
+🔗 [LinkedIn](https://linkedin.com/in/sanazbesharati)
