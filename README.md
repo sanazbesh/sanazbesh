@@ -20,7 +20,7 @@ Python · SQL · scikit-learn · PyTorch · TensorFlow · Hugging Face · Power 
 
 ### 📂 A Few of My Projects  
 - [**AI-LawFirm**](https://github.com/sanazbesh/AI-LawFirm) — RAG-based legal assistant that retrieves and summarizes client information using LLMs  
-- [**Demand Forecasting (LSTM)**](#) — Predicting monthly sales using deep learning and comparing results with ARIMA  
+- [**Demand Forecasting (EFT)**](#) — Developed a multi-horizon forecasting pipeline using the Temporal Fusion Transformer (TFT) with PyTorch Lightning and visualized forecasts in a Streamlit dashboard.  
 - [**Supply Chain Optimization**](#) — Mixed-integer optimization model in Gurobi to minimize logistics costs  
 
 ---
