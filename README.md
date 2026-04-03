@@ -1,35 +1,83 @@
-# Hi there 👋 I'm Sanaz  
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:334155&height=110&section=header&text=Sanaz%20Besharati&fontSize=30&fontColor=ffffff" />
+</p>
 
-I recently completed my **MEng in Mechanical & Industrial Engineering** at the **University of Toronto**, where I specialized in **Data Analytics and Machine Learning**.  
+<h3 align="center">AI • Analytics • Operations • Human-Centered Problem Solving</h3>
 
-My background is in **industrial engineering**, but my work now focuses on **applied AI** — building practical systems that connect data, optimization, and machine learning. I enjoy projects that bring real structure and efficiency to how people use intelligent tools.  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,docker,postgresql,mongodb,azure" />
+</p>
 
----
-
-### 🧠 Current Work  
-- Developing a **Retrieval-Augmented Generation (RAG)** pipeline for an AI-based **client management app for lawyers**  
-- Working with **prompt refinement**, **vector databases**, and **document retrieval** to improve the relevance of LLM responses  
-- Continuing independent projects in **forecasting**, **optimization**, and **data-driven decision support**
-
----
-
-### ⚙️ Tools and Technologies  
-Python · SQL · scikit-learn · PyTorch · TensorFlow · Hugging Face · Power BI · Pandas · NumPy · Gurobi · Azure  
-
----
-
-### 📂 A Few of My Projects  
-- [**AI-LawFirm**](https://github.com/sanazbesh/AI-LawFirm) — RAG-based legal assistant that retrieves and summarizes client information using LLMs  
-- [**Demand Forecasting (EFT)**](#) — Developed a multi-horizon forecasting pipeline using the Temporal Fusion Transformer (TFT) with PyTorch Lightning and visualized forecasts in a Streamlit dashboard.  
-- [**Supply Chain Optimization**](#) — Mixed-integer optimization model in Gurobi to minimize logistics costs  
+<p align="center">
+  <img src="https://img.shields.io/badge/Apache%20Spark-Data%20Engineering-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hadoop-Big%20Data-FFCC00?style=flat-square&logo=apachehadoop&logoColor=black" />
+  <img src="https://img.shields.io/badge/Power%20BI-Dashboarding-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Gurobi-Optimization-E53935?style=flat-square" />
+  <img src="https://img.shields.io/badge/Alteryx-Analytics-0078C0?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-LLM%20Tools-FFBF00?style=flat-square&logo=huggingface&logoColor=black" />
+</p>
 
 ---
 
-### 🌱 A Bit More About Me  
-I like designing systems that turn data and algorithms into useful, reliable decisions.  
-Right now, I’m focused on exploring how **LLMs and RAG** can be applied responsibly in real-world domains like law and business operations.  
+## A little about me
 
-If you’re working on something similar or want to connect, feel free to reach out.  
+My background sits between **logistics, analytics, and people-focused business work**.
 
-📫 **besharatisanaz48@gmail.com**  
-🔗 [LinkedIn](https://linkedin.com/in/sanazbesharati)
+I completed my first master's in **Logistics / Industrial Engineering**, then my second master's at the **University of Toronto** in **Analytics and Machine Learning**. That combination shaped how I work: find the friction first, understand the system, and then decide what kind of solution actually makes sense.
+
+I have also worked in **technical recruitment and management**, with a strong focus on recruitment funnel analysis, KPI tracking, dashboard development, and cross-functional coordination. That experience made problem finding just as important to me as problem solving. In many environments, the hardest part is not building the model. It is understanding the people, the workflow, and the bottleneck clearly enough to solve the right problem.
+
+Because of that, I am especially interested in applying **AI, analytics, and intelligent systems** to areas where domain understanding matters, especially **operations, logistics, workforce processes, decision support, and business performance**.
+
+<p>
+  <img src="https://img.shields.io/badge/Logistics%20%26%20Operations-DCFCE7?style=flat-square" />
+  <img src="https://img.shields.io/badge/People%20%26%20Process-FCE7F3?style=flat-square" />
+  <img src="https://img.shields.io/badge/Problem%20Finding-DBEAFE?style=flat-square" />
+  <img src="https://img.shields.io/badge/Decision%20Support-FEF3C7?style=flat-square" />
+</p>
+
+## What I bring
+
+- AI and analytics skills tied to real operational use cases  
+- Strong problem framing and bottleneck identification  
+- Experience with KPIs, dashboards, and funnel performance analysis  
+- Comfort working across technical and non-technical teams  
+- Domain knowledge in logistics, operations, and human workflows  
+
+---
+
+## Current focus
+
+- AI applications for operations and business workflows  
+- LLM and RAG systems with practical use cases  
+- Forecasting and decision support  
+- Process and performance improvement  
+- Analytics for logistics, workforce, and operational planning  
+
+<p>
+  <img src="https://img.shields.io/badge/Operations%20AI-C4B5FD?style=flat-square" />
+  <img src="https://img.shields.io/badge/RAG%20Systems-A7F3D0?style=flat-square" />
+  <img src="https://img.shields.io/badge/Forecasting-FDE68A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Workforce%20Analytics-FBCFE8?style=flat-square" />
+</p>
+
+## Selected work
+
+| Project | What it focused on |
+|---|---|
+| **AI-based Legal Assistant** | Built a RAG pipeline for a legal client-management use case using prompt refinement, vector search, and document retrieval |
+| **Demand Forecasting** | Developed a multi-horizon forecasting pipeline using Temporal Fusion Transformer (TFT) and presented results in Streamlit |
+| **Supply Chain Optimization** | Built a mixed-integer optimization model in Gurobi to support better logistics planning and cost reduction |
+
+---
+
+## Tools
+
+`Python` `SQL` `PyTorch` `TensorFlow` `scikit-learn` `Docker` `PostgreSQL` `MongoDB` `Apache Spark` `Hadoop` `Power BI` `Azure` `Gurobi` `Alteryx`
+
+---
+
+## Connect
+
+📫 **Email:** besharatisanaz48@gmail.com  
+🔗 **LinkedIn:** Add LinkedIn link here
