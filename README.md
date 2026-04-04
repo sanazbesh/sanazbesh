@@ -80,4 +80,4 @@ Because of that, I am especially interested in applying **AI, analytics, and int
 ## Connect
 
 📫 **Email:** besharatisanaz48@gmail.com  
-🔗 **LinkedIn:** Add LinkedIn link here
+🔗 **LinkedIn:** https://www.linkedin.com/in/sanazbesharati/
