@@ -25,7 +25,7 @@ My background sits between **logistics, analytics, and people-focused business w
 
 I completed my first master's in **Logistics / Industrial Engineering**, then my second master's at the **University of Toronto** in **Analytics and Machine Learning**. That combination shaped how I work: find the friction first, understand the system, and then decide what kind of solution actually makes sense.
 
-I have also worked in **technical recruitment and management**, with a strong focus on recruitment funnel analysis, KPI tracking, dashboard development, and cross-functional coordination. That experience made problem finding just as important to me as problem solving. In many environments, the hardest part is not building the model. It is understanding the people, the workflow, and the bottleneck clearly enough to solve the right problem.
+I have also worked as a data analyst focused on HR and recruitment data, with a strong emphasis on recruitment funnel analysis, KPI tracking, dashboard development, and cross functional coordination. That experience made problem finding just as important to me as problem solving. In many environments, the hardest part is not building the model. It is understanding the people, the workflow, and the bottleneck clearly enough to solve the right problem.
 
 Because of that, I am especially interested in applying **AI, analytics, and intelligent systems** to areas where domain understanding matters, especially **operations, logistics, workforce processes, decision support, and business performance**.
 
